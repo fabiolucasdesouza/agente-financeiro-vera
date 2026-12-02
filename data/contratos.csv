@@ -1,0 +1,8 @@
+id_contrato,id_projeto,setor,tipo_contrato,cnpj_fornecedor,data_inicio,data_fim,vencimento_garantia,certidoes_validas,data_base_reajuste,valor_inicial,valor_aditivos_acumulados,valor_acumulado_anterior,avanco_fisico_pct,ultima_medicao_data,exige_os,fiscal_id,gestor_id
+CT-101,PRJ-01,Facilities,Servicos,11.222.333/0001-01,2026-01-01,2027-12-31,2028-01-31,Sim,2027-01-01,360000.00,0.00,150000.00,42.0,2026-11-20,Nao,PES-01,PES-02
+CT-102,PRJ-02,Manutencao Industrial,Manutencao,22.333.444/0001-02,2025-06-01,2027-05-31,2026-11-15,Nao,2027-06-01,500000.00,140000.00,480000.00,74.0,2026-11-25,Sim,PES-03,PES-04
+CT-103,PRJ-03,Logistica,Armazem,33.444.555/0001-03,2025-01-15,2027-01-15,2027-01-15,Sim,2027-01-15,420000.00,20000.00,390000.00,88.0,2026-11-28,Nao,PES-05,PES-06
+CT-104,PRJ-04,Suprimentos,Compras,44.555.666/0001-04,2025-09-01,2027-08-31,2027-09-30,Sim,2027-09-01,800000.00,0.00,120000.00,15.0,2026-07-10,Nao,PES-07,PES-08
+CT-105,PRJ-05,Qualidade,Laboratorio,55.666.777/0001-05,2025-12-20,2027-12-19,2027-12-31,Sim,2026-12-20,300000.00,0.00,145000.00,48.0,2026-11-22,Sim,PES-09,PES-10
+CT-106,PRJ-06,Operacoes Maritimas,Navio,66.777.888/0001-06,2026-01-01,2027-12-31,2028-01-31,Sim,2027-01-01,1500000.00,0.00,1050000.00,45.0,2026-11-26,Sim,PES-11,PES-12
+CT-107,PRJ-07,Offshore,Plataforma,77.888.999/0001-07,2026-06-01,2028-05-31,2028-06-30,Sim,2027-06-01,2000000.00,0.00,1650000.00,80.0,2026-11-29,Sim,PES-13,PES-14
