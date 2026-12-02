@@ -1,0 +1,13 @@
+id_bm,recurso_id,certificacao_valida,registro_acesso_planta,incidente_sms_ou_sla,glosa_devida_brl
+BM-001,REC-101,Sim,Sim,Nao,0.0
+BM-002,REC-102,Sim,Sim,Nao,0.0
+BM-003,REC-103,Sim,Sim,Nao,0.0
+BM-004,REC-104,Sim,Sim,Sim,3200.0
+BM-005,REC-105,Sim,Sim,Nao,0.0
+BM-006,REC-106,Sim,Sim,Nao,0.0
+BM-007,REC-107,Sim,Sim,Nao,0.0
+BM-008,REC-108,Nao,Sim,Nao,0.0
+BM-009,REC-109,Sim,Nao,Nao,0.0
+BM-010,REC-110,Sim,Sim,Nao,0.0
+BM-011,REC-111,Sim,Sim,Nao,0.0
+BM-012,REC-112,Sim,Sim,Nao,0.0
