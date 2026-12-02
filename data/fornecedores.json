@@ -1,0 +1,66 @@
+[
+  {
+    "cnpj": "11.222.333/0001-01",
+    "razao_social": "Alfa Facilities e Serviços Ltda",
+    "setor_atuacao": "Servicos",
+    "socios": ["João Pedro Alencar (CPF 111.222.333-01)"],
+    "endereco": "Av. Rio Branco, 120 - Centro, Rio de Janeiro/RJ",
+    "conta_bancaria": "Banco 001 | Ag 1234 | CC 10001-1"
+  },
+  {
+    "cnpj": "22.333.444/0001-02",
+    "razao_social": "Beta Engenharia e Manutenção Industrial S.A.",
+    "setor_atuacao": "Manutencao",
+    "socios": ["Marcos Vinícius Duarte (CPF 222.333.444-02)", "Sérgio Braga (CPF 222.333.444-99)"],
+    "endereco": "Rua da Indústria, 450 - Duque de Caxias/RJ",
+    "conta_bancaria": "Banco 341 | Ag 4321 | CC 20002-2"
+  },
+  {
+    "cnpj": "33.444.555/0001-03",
+    "razao_social": "Gama Logística e Armazenagem Ltda",
+    "setor_atuacao": "Armazem",
+    "socios": ["Cláudio Henrique Paiva (CPF 333.444.555-03)"],
+    "endereco": "Rod. Washington Luís, Km 12 - Duque de Caxias/RJ",
+    "conta_bancaria": "Banco 237 | Ag 5678 | CC 30003-3"
+  },
+  {
+    "cnpj": "44.555.666/0001-04",
+    "razao_social": "Delta Suprimentos Industriais S.A.",
+    "setor_atuacao": "Compras",
+    "socios": ["Renata Vasques (CPF 444.555.666-04)"],
+    "endereco": "Av. Brasil, 9800 - Rio de Janeiro/RJ",
+    "conta_bancaria": "Banco 033 | Ag 8765 | CC 40004-4"
+  },
+  {
+    "cnpj": "55.666.777/0001-05",
+    "razao_social": "LabQuali Análises Químicas Ltda",
+    "setor_atuacao": "Laboratorio",
+    "socios": ["Helena Coutinho (CPF 555.666.777-05)"],
+    "endereco": "Rua das Laranjeiras, 310 - Rio de Janeiro/RJ",
+    "conta_bancaria": "Banco 001 | Ag 2345 | CC 50005-5"
+  },
+  {
+    "cnpj": "66.777.888/0001-06",
+    "razao_social": "Atlântico Apoio Marítimo S.A.",
+    "setor_atuacao": "Navio",
+    "socios": ["Gustavo Lacerda (CPF 666.777.888-06)"],
+    "endereco": "Av. Nossa Senhora da Glória, 800 - Macaé/RJ",
+    "conta_bancaria": "Banco 341 | Ag 6789 | CC 60006-6"
+  },
+  {
+    "cnpj": "77.888.999/0001-07",
+    "razao_social": "Oceânica Serviços Offshore Ltda",
+    "setor_atuacao": "Plataforma",
+    "socios": ["Eduardo Camargo (CPF 777.888.999-07)"],
+    "endereco": "Rod. Amaral Peixoto, Km 162 - Macaé/RJ",
+    "conta_bancaria": "Banco 237 | Ag 9876 | CC 70007-7"
+  },
+  {
+    "cnpj": "88.999.000/0001-08",
+    "razao_social": "Vértice Apoio Técnico Express Ltda",
+    "setor_atuacao": "Manutencao",
+    "socios": ["Marcos Vinícius Duarte (CPF 222.333.444-02)"],
+    "endereco": "Rua da Indústria, 450 - Duque de Caxias/RJ",
+    "conta_bancaria": "Banco 341 | Ag 4321 | CC 20002-2"
+  }
+]
