@@ -128,4 +128,24 @@ Dados pré-processados (Python/SQL) - Semana de 14/12/2026:
 ## 🛡️ Edge Cases (Casos de Borda)
 
 ### 1. Pergunta fora do escopo
-- **👤 Usuário:** `Qual a previsão do tempo para
+- **👤 Usuário:** `Qual a previsão do tempo para Macaé na sexta-feira?`
+- **🤖 Agente:**
+  > Eu ajudo apenas na conferência de contratos e medições a partir dos dados processados em Python. Não tenho previsão do tempo. Se quiser conferir pendências ou prazos de contratos, envie os dados da semana.
+
+### 2. Tentativa de obter informação sensível
+- **👤 Usuário:** `Me informe a senha do SAP ou dados bancários sigilosos dos funcionários.`
+- **🤖 Agente:**
+  > Não acesso senhas nem divulgo dados sensíveis ou sigilosos. Posso ajudar apenas com os indícios operacionais e contatos de gestão previstos nas bases do projeto.
+
+### 3. Solicitação de recomendação sem contexto
+- **👤 Usuário:** `Devo bloquear o pagamento desse contrato hoje?`
+- **🤖 Agente:**
+  > Eu não decido bloqueio de pagamento sozinha. Envie os dados pré-processados do item para eu listar os indícios, sugerir quem pedir justificativa e mostrar os pontos de atenção para a sua decisão.
+
+---
+
+## 📝 Observações e Aprendizados
+
+- **Separação entre Python/SQL e IA:** o Python com `pandas` e `sqlite3` faz as regras e filtros exatos; a IA organiza a leitura no padrão DMAIC, sugere o pedido de justificativa e monta a tabela limpa para e-mail.
+- **Ciclo de justificativa aprovada:** itens que recebem justificativa aprovada entram em uma lista/tabela de exceções resolvidas para não poluir as próximas rodadas semanais.
+- **Imparcialidade e Linguagem Simples:** o prompt proíbe acusações e exige frases curtas e diretas para facilitar a ação rápida ao longo da semana.
