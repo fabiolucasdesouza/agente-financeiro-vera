@@ -1,0 +1,12 @@
+id_contrato,codigo_item,descricao_ppu,unidade,preco_unitario_contratado,margem_item
+CT-101,PPU-101-A,Manutenção preventiva mensal de sistema de climatização,Mes,15000.0,Normal
+CT-101,PPU-101-B,Limpeza técnica predial e áreas administrativas,Mes,15000.0,Normal
+CT-102,PPU-102-A,Manutenção corretiva de válvulas de controle,HH,180.0,Alta
+CT-102,PPU-102-B,Inspeção mecânica rotativa preventiva,HH,140.0,Normal
+CT-103,PPU-103-A,Armazenagem paletizada e movimentação de carga,Mes,32000.0,Normal
+CT-104,PPU-104-A,Fornecimento de kit sobressalentes industriais,Unid,25000.0,Normal
+CT-105,PPU-105-A,Ensaio cromatográfico e análise físico-química,Amostra,850.0,Normal
+CT-106,PPU-106-A,Afretamento diário embarcação apoio PSV,Diaria,25000.0,Normal
+CT-106,PPU-106-B,Taxa de espera operacional (Standby embarcação),Hora,950.0,Alta
+CT-107,PPU-107-A,Soldagem especializada offshore qualificada,HH,320.0,Alta
+CT-107,PPU-107-B,Montagem de andaime tubular offshore,HH,160.0,Normal
