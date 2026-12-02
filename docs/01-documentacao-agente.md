@@ -62,11 +62,13 @@ Profissional e acessível, seguindo rigorosamente as regras de **Linguagem Simpl
 
 ```mermaid
 flowchart TD
-    A["Gestor"] -->|"Envia medicoes.csv"| B["Interface"]
-    B --> C["Motor Python - Regras e Calculos"]
-    C -->|"Valida dados e isola desvios em JSON"| D["LLM - Analise DMAIC em Linguagem Simples"]
-    D --> E["Validacao Anti-Alucinacao"]
-    E --> F["Parecer Executivo e Acao"]
+    A["Gestor"] -->|"1. Planejar: envia a planilha de medições do mês"| B["Tela do Sistema"]
+    B --> C["2. Executar: Python faz as contas e aplica as regras"]
+    C -->|"Separa os erros encontrados"| D["3. Conferir: Inteligência Artificial explica os desvios"]
+    D --> E["Trava de Segurança: confere se nenhum número foi inventado"]
+    E --> F["4. Agir: entrega o parecer claro e a ação sugerida"]
+    F -->|"Gestor decide aprovar ou cobrar correção"| A
+    F -.->|"5. Controlar: atualiza as regras para evitar o erro no próximo mês"| C
 ```
 ### Componentes
 
