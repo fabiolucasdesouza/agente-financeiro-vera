@@ -1,30 +1,272 @@
 [
   {
-    "codigo": "ERR-01",
-    "nome": "Lançamento duplicado",
-    "regra_deteccao": "Mesmo contrato, fornecedor, data, item e valor medido repetidos no arquivo",
-    "severidade": "Alta",
-    "acao_padrao": "Reter pagamento e solicitar estorno da linha duplicada ao fiscal"
-  },
-  {
-    "codigo": "ERR-02",
-    "nome": "Estouro de valor contratado",
-    "regra_deteccao": "valor_medido > valor_contratado (com valor_contratado > 0)",
-    "severidade": "Alta",
-    "acao_padrao": "Bloquear excedente e exigir justificativa técnica ou termo aditivo"
-  },
-  {
-    "codigo": "ERR-03",
-    "nome": "Item genérico ou vago",
-    "regra_deteccao": "Descrição contém termos como 'diversos', 'outros', 'geral' ou 'ajuste'",
+    "codigo": "PRZ-01",
+    "grupo": "Prazos",
+    "subgrupo": "Vencimento com antecedência real (30/60/90/180 dias)",
+    "descricao": "Contrato com término previsto dentro de janela crítica de 30, 60, 90 ou 180 dias sem renovação ou substituto formalizado",
     "severidade": "Média",
-    "acao_padrao": "Solicitar detalhamento do escopo executado e evidência fotográfica/OS"
+    "avisar_1a_vez": "PES-02",
+    "avisar_reincidencia": "PES-15",
+    "acao_padrao": "Abrir processo de prorrogação, aditivo ou nova contratação conforme antecedência do setor"
   },
   {
-    "codigo": "ERR-04",
-    "nome": "Cobrança sem lastro contratual",
-    "regra_deteccao": "valor_contratado == 0 e valor_medido > 0",
+    "codigo": "PRZ-02",
+    "grupo": "Prazos",
+    "subgrupo": "Garantias, seguros e certidões",
+    "descricao": "Seguro-garantia, fiança bancária, apólice de responsabilidade civil ou certidões vencidas ou inválidas",
+    "severidade": "Alta",
+    "avisar_1a_vez": "PES-02",
+    "avisar_reincidencia": "PES-15",
+    "acao_padrao": "Reter pagamento e exigir renovação da garantia ou certidão antes de liberar o boletim"
+  },
+  {
+    "codigo": "PRZ-03",
+    "grupo": "Prazos",
+    "subgrupo": "Janelas de reajuste e repactuação",
+    "descricao": "Data-base de reajuste (IPCA, IGP-M) ou repactuação (convenção coletiva) vencida ou próxima sem análise financeira",
+    "severidade": "Média",
+    "avisar_1a_vez": "PES-02",
+    "avisar_reincidencia": "PES-15",
+    "acao_padrao": "Calcular impacto orçamentário do índice ou convenção e registrar posição contratual"
+  },
+  {
+    "codigo": "PRZ-04",
+    "grupo": "Prazos",
+    "subgrupo": "SLA do ciclo de medição",
+    "descricao": "Atraso entre envio do Boletim de Medição (BM), geração da Folha de Registro de Serviços (FRS) no SAP e emissão da Nota Fiscal",
+    "severidade": "Média",
+    "avisar_1a_vez": "PES-01",
+    "avisar_reincidencia": "PES-02",
+    "acao_padrao": "Cobrar destravamento da etapa atrasada para evitar acúmulo de medições e multas"
+  },
+  {
+    "codigo": "EXE-01",
+    "grupo": "Execução",
+    "subgrupo": "Burn Rate (Consumo x Prazo)",
+    "descricao": "Percentual financeiro consumido muito acima do percentual de prazo decorrido (desvio de ritmo de gasto)",
+    "severidade": "Alta",
+    "avisar_1a_vez": "PES-02",
+    "avisar_reincidencia": "PES-15",
+    "acao_padrao": "Revisar projeção de saldo com o gestor do contrato e checar mudanças de escopo"
+  },
+  {
+    "codigo": "EXE-02",
+    "grupo": "Execução",
+    "subgrupo": "Descolamento Físico x Financeiro",
+    "descricao": "Percentual financeiro acumulado acima do avanço físico medido em campo",
+    "severidade": "Alta",
+    "avisar_1a_vez": "PES-02",
+    "avisar_reincidencia": "PES-15",
+    "acao_padrao": "Confrontar avanço físico em campo com o valor cobrado antes de autorizar novo pagamento"
+  },
+  {
+    "codigo": "EXE-03",
+    "grupo": "Execução",
+    "subgrupo": "Teto de aditivos e estouro de saldo",
+    "descricao": "Valor medido excede o saldo disponível ou aditivos acumulados ultrapassam o teto de 25% do valor inicial",
     "severidade": "Crítica",
-    "acao_padrao": "Recusar medição imediatamente por ausência de item previsto em contrato"
+    "avisar_1a_vez": "PES-15",
+    "avisar_reincidencia": "PES-16",
+    "acao_padrao": "Bloquear excedente e submeter regularização ou aditivo formal à alçada superior"
+  },
+  {
+    "codigo": "EXE-04",
+    "grupo": "Execução",
+    "subgrupo": "Taxa de espera (Standby) e horas improdutivas",
+    "descricao": "Cobrança de horas de equipe ou equipamento parado (standby / espera) acima do limite aceitável",
+    "severidade": "Alta",
+    "avisar_1a_vez": "PES-02",
+    "avisar_reincidencia": "PES-15",
+    "acao_padrao": "Exigir justificativa operacional do standby e validar se houve falha atribuível ao fornecedor"
+  },
+  {
+    "codigo": "EXE-05",
+    "grupo": "Execução",
+    "subgrupo": "Contratos ociosos",
+    "descricao": "Contrato ativo sem medição relevante há mais de 90 dias com saldo financeiro imobilizado",
+    "severidade": "Baixa",
+    "avisar_1a_vez": "PES-02",
+    "avisar_reincidencia": "PES-15",
+    "acao_padrao": "Avaliar realocação de saldo, encerramento ou necessidade real do contrato"
+  },
+  {
+    "codigo": "TEC-01",
+    "grupo": "Conformidade Técnica",
+    "subgrupo": "Aderência à PPU (Planilha de Preços Unitários)",
+    "descricao": "Código do item, unidade de medida ou preço unitário medido diverge da Planilha de Preços Unitários (PPU)",
+    "severidade": "Alta",
+    "avisar_1a_vez": "PES-01",
+    "avisar_reincidencia": "PES-02",
+    "acao_padrao": "Ajustar medição ao preço e unidade previstos na PPU ou exigir aditivo formal"
+  },
+  {
+    "codigo": "TEC-02",
+    "grupo": "Conformidade Técnica",
+    "subgrupo": "Qualificação e mobilização",
+    "descricao": "Profissional ou recurso medido sem certificação válida (NRs, CBSP/HUET) ou sem mobilização regularizada",
+    "severidade": "Crítica",
+    "avisar_1a_vez": "PES-01",
+    "avisar_reincidencia": "PES-17",
+    "acao_padrao": "Impedir pagamento do recurso sem certificação válida e acionar SMS/fiscalização"
+  },
+  {
+    "codigo": "TEC-03",
+    "grupo": "Conformidade Técnica",
+    "subgrupo": "Aplicação de glosas e SLA/IMR",
+    "descricao": "Ocorrência de incidente de SMS, falha de SLA ou retrabalho sem glosa correspondente aplicada na medição",
+    "severidade": "Alta",
+    "avisar_1a_vez": "PES-02",
+    "avisar_reincidencia": "PES-15",
+    "acao_padrao": "Calcular e descontar a glosa prevista em contrato antes de aprovar o pagamento"
+  },
+  {
+    "codigo": "TEC-04",
+    "grupo": "Conformidade Técnica",
+    "subgrupo": "Escopo sem lastro técnico",
+    "descricao": "Serviço medido sem Ordem de Serviço (OS) válida no SAP PM ou sem lastro técnico exigido pelo contrato",
+    "severidade": "Alta",
+    "avisar_1a_vez": "PES-01",
+    "avisar_reincidencia": "PES-02",
+    "acao_padrao": "Devolver o boletim para vinculação da OS executada ou aprovação técnica prévia"
+  },
+  {
+    "codigo": "QUA-01",
+    "grupo": "Qualidade dos Lançamentos",
+    "subgrupo": "Itens genéricos ('jeitinho')",
+    "descricao": "Descrição vaga ou genérica ('diversos', 'outros', 'geral', 'ajuste') usada para encobrir ou apressar lançamento",
+    "severidade": "Média",
+    "avisar_1a_vez": "PES-01",
+    "avisar_reincidencia": "PES-02",
+    "acao_padrao": "Exigir descrição objetiva do serviço e memória de cálculo vinculada ao item contratual"
+  },
+  {
+    "codigo": "QUA-02",
+    "grupo": "Qualidade dos Lançamentos",
+    "subgrupo": "Erros de digitação e unidade",
+    "descricao": "Valor ou quantidade atípica, sinal invertido ou descrições quase iguais para o mesmo item no contrato",
+    "severidade": "Média",
+    "avisar_1a_vez": "PES-01",
+    "avisar_reincidencia": "PES-02",
+    "acao_padrao": "Corrigir erro de digitação ou padronizar a descrição do item antes do fechamento"
+  },
+  {
+    "codigo": "QUA-03",
+    "grupo": "Qualidade dos Lançamentos",
+    "subgrupo": "Duplicidade operacional",
+    "descricao": "Mesmo BM, OS ou combinação de contrato, fornecedor, data e valor lançada mais de uma vez",
+    "severidade": "Alta",
+    "avisar_1a_vez": "PES-01",
+    "avisar_reincidencia": "PES-02",
+    "acao_padrao": "Reter lançamento repetido e solicitar estorno imediato no sistema"
+  },
+  {
+    "codigo": "QUA-04",
+    "grupo": "Qualidade dos Lançamentos",
+    "subgrupo": "Alocação contábil incorreta",
+    "descricao": "Centro de custo, elemento PEP ou competência divergentes do cadastro oficial do projeto ou contrato",
+    "severidade": "Média",
+    "avisar_1a_vez": "PES-01",
+    "avisar_reincidencia": "PES-02",
+    "acao_padrao": "Reclassificar centro de custo, elemento PEP ou competência antes da contabilização"
+  },
+  {
+    "codigo": "FRD-01",
+    "grupo": "Fraude",
+    "subgrupo": "Fracionamento de medição ou pedido (Split)",
+    "descricao": "Múltiplos lançamentos próximos com valores logo abaixo do limite de alçada para evitar aprovação superior",
+    "severidade": "Crítica",
+    "avisar_1a_vez": "PES-15",
+    "avisar_reincidencia": "PES-17",
+    "acao_padrao": "Reter os lançamentos fracionados e encaminhar para análise de integridade e alçada"
+  },
+  {
+    "codigo": "FRD-02",
+    "grupo": "Fraude",
+    "subgrupo": "Jogo de planilha",
+    "descricao": "Consumo acelerado ou desproporcional de itens de margem alta em relação a itens de margem normal",
+    "severidade": "Alta",
+    "avisar_1a_vez": "PES-15",
+    "avisar_reincidencia": "PES-17",
+    "acao_padrao": "Auditar quantidades medidas nos itens de maior margem e cruzar com o cronograma físico"
+  },
+  {
+    "codigo": "FRD-03",
+    "grupo": "Fraude",
+    "subgrupo": "Variação oculta de preço unitário",
+    "descricao": "Preço unitário medido superior ao contratado sem reajuste ou aditivo formal aprovado",
+    "severidade": "Crítica",
+    "avisar_1a_vez": "PES-15",
+    "avisar_reincidencia": "PES-17",
+    "acao_padrao": "Bloquear diferença de preço e apurar origem da alteração não autorizada"
+  },
+  {
+    "codigo": "FRD-04",
+    "grupo": "Fraude",
+    "subgrupo": "Faturamento fantasma ou em dobro",
+    "descricao": "Cobrança de recurso ou serviço sem registro físico de acesso (catraca, portaria, embarque) ou em duplicidade cruzada",
+    "severidade": "Crítica",
+    "avisar_1a_vez": "PES-17",
+    "avisar_reincidencia": "PES-17",
+    "acao_padrao": "Bloquear pagamento imediatamente e confrontar registros de acesso/presença em campo"
+  },
+  {
+    "codigo": "FRD-05",
+    "grupo": "Fraude",
+    "subgrupo": "Concentração e vínculo atípico",
+    "descricao": "Vínculo societário, endereço ou conta bancária compartilhada entre fornecedores ou concentração atípica de desvios",
+    "severidade": "Crítica",
+    "avisar_1a_vez": "PES-17",
+    "avisar_reincidencia": "PES-17",
+    "acao_padrao": "Registrar alerta de conflito/vínculo e submeter à auditoria e compliance"
+  },
+  {
+    "codigo": "GOV-01",
+    "grupo": "Regras de Negócio",
+    "subgrupo": "Bypass de fluxo (pular etapas)",
+    "descricao": "Aprovação registrada sem validação prévia obrigatória do fiscal de contrato",
+    "severidade": "Crítica",
+    "avisar_1a_vez": "PES-15",
+    "avisar_reincidencia": "PES-17",
+    "acao_padrao": "Suspender liberação até que o fiscal valide tecnicamente a execução"
+  },
+  {
+    "codigo": "GOV-02",
+    "grupo": "Regras de Negócio",
+    "subgrupo": "Quebra de Segregação de Funções (SoD)",
+    "descricao": "Mesmo usuário executa etapas incompatíveis (ex.: cria/lança o boletim e também aprova o pagamento)",
+    "severidade": "Crítica",
+    "avisar_1a_vez": "PES-15",
+    "avisar_reincidencia": "PES-17",
+    "acao_padrao": "Bloquear aprovação conflitante e exigir aprovação independente por usuário autorizado"
+  },
+  {
+    "codigo": "GOV-03",
+    "grupo": "Regras de Negócio",
+    "subgrupo": "Aprovação fora de alçada",
+    "descricao": "Valor aprovado ultrapassa o limite financeiro de alçada do aprovador",
+    "severidade": "Crítica",
+    "avisar_1a_vez": "PES-15",
+    "avisar_reincidencia": "PES-16",
+    "acao_padrao": "Escalar aprovação para o gestor ou diretor com alçada compatível ao valor"
+  },
+  {
+    "codigo": "GOV-04",
+    "grupo": "Regras de Negócio",
+    "subgrupo": "Aprovação 'carimbo cego' ou atípica",
+    "descricao": "Aprovação em lote muito rápida, fora do horário comercial ou com aprovador registrado em férias",
+    "severidade": "Alta",
+    "avisar_1a_vez": "PES-15",
+    "avisar_reincidencia": "PES-17",
+    "acao_padrao": "Revisar o lote aprovado e confirmar autenticidade e análise efetiva do aprovador"
+  },
+  {
+    "codigo": "GOV-05",
+    "grupo": "Regras de Negócio",
+    "subgrupo": "Fuga de contrato (Contract Leakage)",
+    "descricao": "Pedido avulso lançado para categoria ou fornecedor que já possui contrato guarda-chuva ativo",
+    "severidade": "Alta",
+    "avisar_1a_vez": "PES-02",
+    "avisar_reincidencia": "PES-15",
+    "acao_padrao": "Direcionar compra para o contrato vigente e apurar o motivo do pedido avulso"
   }
 ]
