@@ -1,0 +1,26 @@
+[
+  {
+    "id_pessoa": "PES-01",
+    "nome": "Carlos Mendes",
+    "cargo": "Fiscal de Contrato",
+    "email": "carlos.mendes@empresa.com.br",
+    "alcada_aprovacao_brl": 0.00,
+    "papel": "Conferência em campo e validação técnica do boletim"
+  },
+  {
+    "id_pessoa": "PES-02",
+    "nome": "Ana Paula Rocha",
+    "cargo": "Gestora de Contratos",
+    "email": "ana.rocha@empresa.com.br",
+    "alcada_aprovacao_brl": 15000.00,
+    "papel": "Aprovação de medições e tratativa com fornecedores"
+  },
+  {
+    "id_pessoa": "PES-03",
+    "nome": "Roberto Almeida",
+    "cargo": "Gerente de Operações",
+    "email": "roberto.almeida@empresa.com.br",
+    "alcada_aprovacao_brl": 50000.00,
+    "papel": "Aprovação de desvios acima de R$ 15.000 e aditivos"
+  }
+]
