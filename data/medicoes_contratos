@@ -1,0 +1,9 @@
+id_contrato,id_projeto,fornecedor,data,descricao_item,valor_contratado,valor_medido
+CT-104,PRJ-01,Alfa Manutenção,2026-11-05,Manutenção preventiva chiller,12000.00,12000.00
+CT-104,PRJ-01,Alfa Manutenção,2026-11-05,Manutenção preventiva chiller,12000.00,12000.00
+CT-209,PRJ-01,Beta Engenharia,2026-11-12,Serviços diversos de apoio,5000.00,8400.00
+CT-315,PRJ-01,Gama Limpeza,2026-11-18,Limpeza técnica mensal,9500.00,9500.00
+CT-209,PRJ-01,Beta Engenharia,2026-11-22,Ajuste complementar fora de escopo,0.00,3200.00
+CT-401,PRJ-02,Delta Energia,2026-11-25,Instalação de painel elétrico,40000.00,58000.00
+CT-402,PRJ-02,Delta Energia,2026-11-26,Cabeamento estruturado setor B,22000.00,22000.00
+CT-405,PRJ-02,Ômega Civil,2026-11-28,Recomposição de piso técnico,15000.00,15000.00
