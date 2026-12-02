@@ -1,0 +1,17 @@
+[
+  {
+    "id_projeto": "PRJ-01",
+    "nome_projeto": "Manutenção Predial Sede",
+    "centro_custo": "CC-1020",
+    "orcamento_mensal": 45000.00,
+    "gestor_id": "PES-02"
+  },
+  {
+    "id_projeto": "PRJ-02",
+    "nome_projeto": "Obra Subestação Sul",
+    "centro_custo": "CC-2050",
+    "orcamento_mensal": 120000.00,
+    "gestor_id": "PES-02"
+  }
+]
+2.
