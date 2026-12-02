@@ -1,0 +1,30 @@
+[
+  {
+    "codigo": "ERR-01",
+    "nome": "Lançamento duplicado",
+    "regra_deteccao": "Mesmo contrato, fornecedor, data, item e valor medido repetidos no arquivo",
+    "severidade": "Alta",
+    "acao_padrao": "Reter pagamento e solicitar estorno da linha duplicada ao fiscal"
+  },
+  {
+    "codigo": "ERR-02",
+    "nome": "Estouro de valor contratado",
+    "regra_deteccao": "valor_medido > valor_contratado (com valor_contratado > 0)",
+    "severidade": "Alta",
+    "acao_padrao": "Bloquear excedente e exigir justificativa técnica ou termo aditivo"
+  },
+  {
+    "codigo": "ERR-03",
+    "nome": "Item genérico ou vago",
+    "regra_deteccao": "Descrição contém termos como 'diversos', 'outros', 'geral' ou 'ajuste'",
+    "severidade": "Média",
+    "acao_padrao": "Solicitar detalhamento do escopo executado e evidência fotográfica/OS"
+  },
+  {
+    "codigo": "ERR-04",
+    "nome": "Cobrança sem lastro contratual",
+    "regra_deteccao": "valor_contratado == 0 e valor_medido > 0",
+    "severidade": "Crítica",
+    "acao_padrao": "Recusar medição imediatamente por ausência de item previsto em contrato"
+  }
+]
