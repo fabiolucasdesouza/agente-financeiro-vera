@@ -1,26 +1,123 @@
 [
   {
     "id_pessoa": "PES-01",
-    "nome": "Carlos Mendes",
+    "nome": "Lucas Ferreira",
+    "setor": "Facilities",
     "cargo": "Fiscal de Contrato",
-    "email": "carlos.mendes@empresa.com.br",
+    "email": "lucas.ferreira@empresa.com.br",
     "alcada_aprovacao_brl": 0.00,
-    "papel": "Conferência em campo e validação técnica do boletim"
+    "pode_criar_bm": true,
+    "pode_aprovar_bm": false,
+    "em_ferias": false
   },
   {
     "id_pessoa": "PES-02",
     "nome": "Ana Paula Rocha",
+    "setor": "Facilities",
     "cargo": "Gestora de Contratos",
     "email": "ana.rocha@empresa.com.br",
-    "alcada_aprovacao_brl": 15000.00,
-    "papel": "Aprovação de medições e tratativa com fornecedores"
+    "alcada_aprovacao_brl": 25000.00,
+    "pode_criar_bm": false,
+    "pode_aprovar_bm": true,
+    "em_ferias": false
   },
   {
     "id_pessoa": "PES-03",
-    "nome": "Roberto Almeida",
-    "cargo": "Gerente de Operações",
-    "email": "roberto.almeida@empresa.com.br",
+    "nome": "Carlos Mendes",
+    "setor": "Manutencao Industrial",
+    "cargo": "Fiscal de Manutenção",
+    "email": "carlos.mendes@empresa.com.br",
+    "alcada_aprovacao_brl": 0.00,
+    "pode_criar_bm": true,
+    "pode_aprovar_bm": false,
+    "em_ferias": false
+  },
+  {
+    "id_pessoa": "PES-04",
+    "nome": "Ricardo Nogueira",
+    "setor": "Manutencao Industrial",
+    "cargo": "Gestor de Manutenção",
+    "email": "ricardo.nogueira@empresa.com.br",
+    "alcada_aprovacao_brl": 40000.00,
+    "pode_criar_bm": false,
+    "pode_aprovar_bm": true,
+    "em_ferias": false
+  },
+  {
+    "id_pessoa": "PES-05",
+    "nome": "Fernanda Lima",
+    "setor": "Logistica",
+    "cargo": "Fiscal de Armazém",
+    "email": "fernanda.lima@empresa.com.br",
+    "alcada_aprovacao_brl": 0.00,
+    "pode_criar_bm": true,
+    "pode_aprovar_bm": false,
+    "em_ferias": false
+  },
+  {
+    "id_pessoa": "PES-06",
+    "nome": "Marcelo Tavares",
+    "setor": "Logistica",
+    "cargo": "Gestor de Logística",
+    "email": "marcelo.tavares@empresa.com.br",
+    "alcada_aprovacao_brl": 35000.00,
+    "pode_criar_bm": false,
+    "pode_aprovar_bm": true,
+    "em_ferias": false
+  },
+  {
+    "id_pessoa": "PES-07",
+    "nome": "Juliana Castro",
+    "setor": "Suprimentos",
+    "cargo": "Analista de Compras",
+    "email": "juliana.castro@empresa.com.br",
+    "alcada_aprovacao_brl": 0.00,
+    "pode_criar_bm": true,
+    "pode_aprovar_bm": false,
+    "em_ferias": false
+  },
+  {
+    "id_pessoa": "PES-08",
+    "nome": "Eduardo Siqueira",
+    "setor": "Suprimentos",
+    "cargo": "Gestor de Suprimentos",
+    "email": "eduardo.siqueira@empresa.com.br",
     "alcada_aprovacao_brl": 50000.00,
-    "papel": "Aprovação de desvios acima de R$ 15.000 e aditivos"
-  }
-]
+    "pode_criar_bm": false,
+    "pode_aprovar_bm": true,
+    "em_ferias": false
+  },
+  {
+    "id_pessoa": "PES-09",
+    "nome": "Patrícia Gomes",
+    "setor": "Qualidade",
+    "cargo": "Técnica de Laboratório",
+    "email": "patricia.gomes@empresa.com.br",
+    "alcada_aprovacao_brl": 0.00,
+    "pode_criar_bm": true,
+    "pode_aprovar_bm": false,
+    "em_ferias": false
+  },
+  {
+    "id_pessoa": "PES-10",
+    "nome": "Henrique Bastos",
+    "setor": "Qualidade",
+    "cargo": "Gestor de Qualidade e Lab",
+    "email": "henrique.bastos@empresa.com.br",
+    "alcada_aprovacao_brl": 30000.00,
+    "pode_criar_bm": false,
+    "pode_aprovar_bm": true,
+    "em_ferias": false
+  },
+  {
+    "id_pessoa": "PES-11",
+    "nome": "Rafael Monteiro",
+    "setor": "Operacoes Maritimas",
+    "cargo": "Fiscal de Embarcações",
+    "email": "rafael.monteiro@empresa.com.br",
+    "alcada_aprovacao_brl": 0.00,
+    "pode_criar_bm": true,
+    "pode_aprovar_bm": false,
+    "em_ferias": false
+  },
+  {
