@@ -1,0 +1,22 @@
+{
+  "data_referencia": "2026-12-02",
+  "prazos": {
+    "janelas_vencimento_dias": [30, 60, 90, 180],
+    "alerta_reajuste_dias": 30,
+    "sla_ciclo_medicao_dias": 10
+  },
+  "execucao": {
+    "teto_aditivos_pct": 0.25,
+    "tolerancia_burn_rate_pp": 20.0,
+    "tolerancia_fisico_financeiro_pp": 10.0,
+    "ociosidade_sem_medicao_dias": 90
+  },
+  "qualidade": {
+    "termos_genericos": ["diversos", "outros", "geral", "ajuste"],
+    "janela_aprovacao_lote_segundos": 10
+  },
+  "fraude": {
+    "fracionamento_faixa_alcada_min": 0.85,
+    "fracionamento_faixa_alcada_max": 1.00
+  }
+}
